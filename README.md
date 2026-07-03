@@ -1,6 +1,7 @@
 # MediVault
 
-MediVault is a secure cloud-based medical appointment and records management system developed for the **Database & Cloud Security (TCS 3651)** course.
+MediVault is a secure cloud-based medical appointment and records management system developed for the **Database & Cloud Security (CCS 6344
+)** course.
 
 ## Features
 - Patient and Admin authentication
